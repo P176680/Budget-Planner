@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="calculatorStyle.css">
+            <title>Calculator</title>
+        </head>
+
+<!-------------------------------------------------- CONTAINER SECTION ---------------------------------------------->
+<body>
+    <div class="calculator-container">
+        <div class="memory-display" id="memoryDisplay"></div>
+        <input type="text" id="inputBox" value="0" readonly>
+
+ <!--------------------------------------------------- MAIN SECTION ------------------------------------------------->       
+        <table>
+            <tr>
+                <td class="ACButton" onclick="btnACPressed()">AC</td>
+                <td class="memoryButton" onclick="memoryClear()">MC</td>
+                <td class="memoryButton" onclick="memoryRecall()">MR</td>
+                <td class="operatorButton" onclick="operatorBtnPressed('/')">/</td>
+            </tr>
+            <tr>
+                <td class="digitButton" onclick="digitBtnPressed(7)">7</td>
+                <td class="digitButton" onclick="digitBtnPressed(8)">8</td>
+                <td class="digitButton" onclick="digitBtnPressed(9)">9</td>
+                <td class="operatorButton" onclick="operatorBtnPressed('*')">×</td>
+            </tr>
+            <tr>
+                <td class="digitButton" onclick="digitBtnPressed(4)">4</td>
+                <td class="digitButton" onclick="digitBtnPressed(5)">5</td>
+                <td class="digitButton" onclick="digitBtnPressed(6)">6</td>
+                <td class="operatorButton" onclick="operatorBtnPressed('-')">-</td>
+            </tr>
+            <tr>
+                <td class="digitButton" onclick="digitBtnPressed(1)">1</td>
+                <td class="digitButton" onclick="digitBtnPressed(2)">2</td>
+                <td class="digitButton" onclick="digitBtnPressed(3)">3</td>
+                <td class="operatorButton" onclick="operatorBtnPressed('+')">+</td>
+            </tr>
+            <tr>
+                <td class="digitButton" onclick="digitBtnPressed(0)">0</td>
+                <td class="digitButton" onclick="btnPressed('.')">.</td>
+                <td class="digitButton" onclick="backBtnPressed()">⌫</td>
+                <td class="operatorButton" onclick="equalsBtnPressed()">=</td>
+            </tr>
+        </table>
+
+        <div class="action-buttons">
+            <button id="saveBtn" onclick="memoryAdd()">M+</button>
+            <button id="clearBtn" onclick="memorySubtract()">M-</button>
+        </div> 
+    </div>
+
+<!------------------------------------------------- FOOTER SECTION ----------------------------------------------->
+    <div id="footer">
+        <a href="index.html">HOME</a>
+        <a href="grocery-list.html" target="_blank" rel="noopener noreferrer">GROCERIES</a>
+        <a href="personal-wish-list.html" target="_blank" rel="noopener noreferrer">WISHLIST</a>
+    </div>
+
+<!---------------------------------------------- JAVASCRIPT SECTION -----------------------------------------------> 
+    <script src="calculator.js"></script>
+<!------------------------------------------------ JAVASCRIPT END ------------------------------------------------->    
+</body>
+</html>
+<!--------------------------------------------------- THE END  ----------------------------------------------------> 

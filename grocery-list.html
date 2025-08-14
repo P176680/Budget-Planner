@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+            <link rel="stylesheet" href="style.css">
+            <title>Grocery List</title>
+</head>
+<!--------------------------------------------------- HEADER SECTION -------------------------------------------->
+<body>
+    <div id="header">
+        <a href="index.html">HOME</a>
+        <a href="grocery-list.html">GROCERIES</a>
+        <a href="personal-wish-list.html" target="_blank" rel="noopener noreferrer">WISHLIST</a>
+    </div>
+    <h1>MONTHLY GROCERY LIST</h1>
+<!---------------------------------------------- TABLE HEADER SECTION -------------------------------------------->    
+    <table>
+        <thead>
+            <tr>
+                <th>CATEGORY</th>
+                <th>AMOUNT</th>
+                <th>TOTAL AMOUNT</th>
+                <th colspan="2">CHECKLIST</th>
+            </tr>
+        </thead>
+<!--------------------------------------------- FOOD & GROCERIES SECTION -------------------------------------------->
+        <tbody>
+            <tr>
+                <td><strong>Food & Groceries:</strong></td>
+                <td></td>
+                <td><input id="foodTotal" type="text" value="R0.00" readonly></td>
+                <td colspan="2"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="food1" class="foodInput" type="text" value="R0.00"></td>
+                <td rowspan="5"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="food2" class="foodInput" type="text" value="R0.00"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="food3" class="foodInput" type="text" value="R0.00"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="food4" class="foodInput" type="text" value="R0.00"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="food5" class="foodInput" type="text" value="R0.00"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+<!--------------------------------------------- TOILETRIES SECTION ------------------------------------------------>
+            <tr>
+                <td><strong>Personal Care & Toiletries:</strong></td>
+                <td></td>
+                <td><input id="toiletriesTotal" type="text" value="R0.00" readonly></td>
+                <td colspan="2"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="toiletries1" class="toiletriesInput" type="text" value="R0.00"></td>
+                <td rowspan="5"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="toiletries2" class="toiletriesInput" type="text" value="R0.00"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="toiletries3" class="toiletriesInput" type="text" value="R0.00"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="toiletries4" class="toiletriesInput" type="text" value="R0.00"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="toiletries5" class="toiletriesInput" type="text" value="R0.00"></td>
+                <td><input type="text" class="checklistInput" placeholder="Complete"></td>
+                <td><input type="text" class="checklistInput" placeholder="Pending"></td>
+            </tr>
+<!-------------------------------------------------- TOTAL SECTION ---------------------------------------------->
+            <tr>
+                <td><b>TOTAL COST OF GROCERIES</b></td>
+                <td></td>
+                <td><input id="totalGroceries" type="text" value="R0.00" readonly></td>
+                <td colspan="2"></td>
+            </tr>
+        </tbody>
+    </table>
+<!-------------------------------------------------- FOOTER ECTION ----------------------------------------------->
+        <div id="footer">
+            <a href="about.html" target="_blank" rel="noopener noreferrer">ABOUT</a>
+            <a href="calculator.html" target="_blank" rel="noopener noreferrer">CALCULATOR</a>
+            <a href="contacts.html" target="_blank" rel="noopener noreferrer">CONTACT</a>
+        </div>
+<!--------------------------------------------- SAVE/CLEAR BUTTONS SECTION ---------------------------------------->
+        <div class="action-buttons">
+            <button id="saveBtn">Save Worksheet</button>
+            <button id="clearBtn">Clear Worksheet</button>
+        </div>
+<!----------------------------------------------- JAVASCRIPT SECTION ---------------------------------------------->
+    <script src="grocery.js"></script>
+<!------------------------------------------------ JAVASCRIPT END ------------------------------------------------->
+</body>
+    </html>
+<!--------------------------------------------------- THE END ----------------------------------------------------->

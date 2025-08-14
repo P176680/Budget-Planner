@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+            <link rel="stylesheet" href="style.css">
+
+            <title>Personal Wishlist</title>
+</head>
+<!------------------------------------------------- HEADER SECTION --------------------------------------------->
+<body>
+    <div id="header">
+        <a href="index.html">HOME</a>
+        <a href="grocery-list.html">GROCERIES</a>
+        <a href="personal-wish-list.html">WISHLIST</a>
+    </div>
+    <h1>PERSONAL WISHLIST</h1>
+<!--------------------------------------------- TABLE HEADER SECTION -------------------------------------------->
+    <table>
+        <thead>
+            <tr>
+                <th>CATEGORY</th>
+                <th>AMOUNT</th>
+                <th>TOTAL AMOUNT</th>
+                <th colspan="2">CHECKLIST</th>
+            </tr>
+        </thead>
+<!------------------------------------------------ CLOTHING SECTION -------------------------------------------->
+        <tbody>
+            <tr>
+                <td><strong>Clothing & Accessories:</strong></td>
+                <td></td>
+                <td><input id="clothingTotal" type="text" value="R0.00" readonly></td>
+                <td colspan="2"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="clothing1" class="clothingInput" type="text" value="R0.00"></td>
+                <td rowspan="5"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Complete"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="clothing2" class="clothingInput" type="text" value="R0.00"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Complete"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="clothing3" class="clothingInput" type="text" value="R0.00"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Complete"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="clothing4" class="clothingInput" type="text" value="R0.00"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Complete"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Pending"></td>
+            </tr>
+            <tr>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Add item"></td>
+                <td><input id="clothing5" class="clothingInput" type="text" value="R0.00"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Complete"></td>
+                <td><input type="text" data-text-input class="itemInput" placeholder="Pending"></td>
+            </tr>
+<!------------------------------------------------- TOTAL SECTION ---------------------------------------------->
+            <tr>
+                <td><b>TOTAL WISHLIST</b></td>
+                <td></td>
+                <td><input id="totalWishlist" type="text" value="R0.00" readonly></td>
+                <td colspan="2"></td>
+            </tr>
+        </tbody>
+    </table>
+<!------------------------------------------------- FOOTER SECTION ---------------------------------------------->
+    <div id="footer">
+        <a href="about.html" target="_blank" rel="noopener noreferrer">ABOUT</a>
+        <a href="calculator.html" target="_blank" rel="noopener noreferrer">CALCULATOR</a>
+        <a href="contacts.html" target="_blank" rel="noopener noreferrer">CONTACT</a>
+    </div>
+<!--------------------------------------------- SAVE/CLEAR BUTTONS SECTION --------------------------------------->
+    <div class="action-buttons">
+        <button id="saveBtn">Save Worksheet</button>
+        <button id="clearBtn">Clear Worksheet</button>
+    </div>
+<!---------------------------------------------- JAVASCRIPT SECTION ---------------------------------------------->
+    <script src="personalList.js"></script>
+
+<!------------------------------------------------ JAVASCRIPT END ------------------------------------------------>
+</body>
+</html>
+<!--------------------------------------------------- THE END ---------------------------------------------------->

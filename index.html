@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+            <link rel="stylesheet" href="style.css">
+            <title>Monthly Budget Planner</title>
+        </head>
+<!------------------------------------------------- HEADER SECTION -------------------------------------------->
+    <body>
+            <div id="header">
+            <a href="#">HOME</a>
+            <a href="grocery-list.html" target="_blank" rel="noopener noreferrer">GROCERIES</a>
+            <a href="personal-wish-list.html" target="_blank" rel="noopener noreferrer">WISHLIST</a>
+        </div>
+    
+    <h1>MONTHLY BUDGET PLANNER</h1>
+    <!----------------------------------------- TABLE HEADER SECTION ------------------------------------------->
+    <table>
+        <thead>
+            <tr>
+                <th>CATEGORY</th>
+                <th>NOTES</th>
+                <th>AMOUNT</th>
+                <th>TOTAL AMOUNT</th>
+                <th>OVERDRAFT</th>
+            </tr>
+        </thead>
+    <!--------------------------------------------- INCOME SECTION ------------------------------------------>
+        <tbody>
+            <tr>
+                <td>Income / Overdraft</td>
+                <td></td>
+                <td></td>
+                <td><input id="incomeOverdraft" class="income-input" type="text" value="R0.00"></td>
+                <td><input id="overdraftFacility" class="income-input" type="text" value="R0.00"></td>
+            </tr>
+            <tr>
+                <td>Other Income (e.g, Rental income, Side hustle)</td>
+                <td></td>
+                <td></td>
+                <td><input id="businessIncome" class="income-input" type="text" value="R0.00"></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td><b>NETT MONTHLY INCOME</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td><input id="nettIncome" type="text" value="R0.00" readonly></td>
+            </tr>
+    <!----------------------------------------- FIXED EXPENSES SECTION  ---------------------------------------->
+            <tr>
+                <td><b>FIXED EXPENSES:</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td><input id="fixedExpenses" type="text" value="R0.00" readonly></td>
+            </tr>
+
+            <tr>
+                <td><b>Savings:</b></td>
+                <td></td>
+                <td></td>
+                <td><input id="savings" type="text" value="R0.00" readonly></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Emergency Fund: (3-6 months living expenses)</td>
+                <td></td>
+                <td><input id="emergencyFund" class="savings-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Short Term Savings: (e.g. Vacation, New phone, Furniture)</td>
+                <td></td>
+               <td><input id="shortTermSavings" class="savings-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Medium Term Savings (e,g. New car, Home deposit, New Business)</td>
+                <td></td>
+                <td><input id="mediumTermSavings" class="savings-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Long Term Savings: (e.g, Retirement, Pension, Investments)</td>
+                <td></td>
+                <td><input id="longTermSavings" class="savings-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Education Savings (e.g, Tuitions, Children education)</td>
+                <td></td>
+                <td><input id="eduSavings" class="savings-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Debt Repayment Funds</td>
+                <td><input type="text" data-text-input id="notesField" placeholder="Add short note"></td>
+                <td><input id="debtPayments" class="savings-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Investment Funds (Stocks, ETF's, Property)</td>
+                <td></td>
+                <td><input id="investments" class="savings-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+    <!----------------------------------------- NORMAL EXPENSES SECTION  ---------------------------------------->
+            <tr>
+                <td><b>Day to Day Expenses:</b></td>
+                <td></td>
+                <td></td>
+                <td><input id="normalExpenses" type="text" value="R0.00" readonly></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Utilities (e.g, Water & Electricity)</td>
+                <td></td>
+                <td><input id="electricity" class="normal-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Communication (e.g, Mobile data, Airtime & Internet)</td>
+                <td></td>
+                <td><input id="communication" class="normal-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Transport (e.g, Fuel, Public commutes, Car maintenance)</td>
+                <td></td>
+                <td><input id="transport" class="normal-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Housing Costs (e.g, Rent, Home insurance, Repairs)</td>
+                <td></td>
+                <td><input id="hosingCosts" class="normal-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Health & Fitness (e.g, Gym subscriptions, Basic medicines)</td>
+                <td></td>
+                <td><input id="health" class="normal-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+    <!------------------------------------------- VARIABLE EXPENSES SECTION  ---------------------------------------->
+           <tr>
+                <td><b>VARIABLE EXPENSES</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td><input id="varExpenses" type="text" value="R0.00" readonly></td>
+            </tr>
+            <tr>
+                <td>Food & Groceries <span>(refresh page)</span></td>
+                <td></td>
+                <td><input id="foodTotal" class="variable-expenses-input" type="text" value="R0.00" readonly></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Personal Care (e.g, Toiletries, Grooming, etc) <span>(refresh page)</span></td>
+                <td></td>
+               <td><input id="toiletriesTotal" class="variable-expenses-input" type="text" value="R0.00" readonly></td>  
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Pet Care (e.g, Pet food, Vet visists)</td>
+                <td></td>
+                <td><input id="petCare" class="variable-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>School/Work Needs (e.g, Stationery, Uniforms, Work tools)</td>
+                <td></td>
+                <td><input id="schoolOrWork" class="variable-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+    <!----------------------------------------- DISCRETIONARY EXPENSES SECTION  ------------------------------------->
+            <tr>
+                <td><b>DISCRETIONARY EXPENSES & WISHLIST</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td><input id="discrExpenses" type="text" value="R0.00" readonly></td>
+            </tr>
+            <tr>
+                <td>Dining Out (e.g, Restaurants, Takeouts, Coffee)</td>
+                <td><input type="text" data-text-input id="notesField" placeholder="Add short note"></td>
+                <td><input id="dining" class="discretionary-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Entertainment (e.g, Movies, Concerts, Streaming services)</td>
+                <td></td>
+                <td><input id="entertainment" class="discretionary-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Clothing & Accessories <span>(refresh page)</span></td>
+                <td></td>
+                <td><input id="clothingTotal" class="discretionary-expenses-input" type="text" value="R0.00" readonly></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Hobbies & Leisure (e.g, Crafts, Games, Sports equipment)</td>
+                <td></td>
+                <td><input id="hobbies" class="discretionary-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Gifts & Donations (e.g, Presents, Charity)</td>
+                <td><input type="text" data-text-input id="notesField" placeholder="Add short note"></td>
+                <td><input id="gifts" class="discretionary-expenses-input" type="text" value="R0.00"></td>
+                <td></td>
+                <td></td>
+            </tr>
+    <!-------------------------------------------- TOTAL EXPENSES SECTION  ---------------------------------------->
+        </tbody>
+        <tfoot>
+            <tr>
+                <td><b>TOTAL MONTHLY EXPENSES</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td><input id="totalExpenses" type="text" value="R0.00" readonly></td>
+            </tr>
+            <tr>
+                <td><b>SURPLUS / (SHORTFALL) AFTER EXPENSES</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+               <td><input id="surplusOrShort" type="text" value="R0.00" readonly></td>
+            </tr>
+        </tfoot>
+    </table>
+    <!----------------------------------------------- FOOTER SECTION --------------------------------------------->
+     <div id="footer">
+        <a href="about.html" target="_blank" rel="noopener noreferrer">ABOUT</a>
+        <a href="calculator.html" target="_blank" rel="noopener noreferrer">CALCULATOR</a>
+        <a href="contacts.html" target="_blank" rel="noopener noreferrer">CONTACT</a>
+    </div>
+    <!-------------------------------------------- SAVE OR DELETE BUTTON  ---------------------------------------->
+        <div class="action-buttons">
+    <button id="saveBtn">Save Worksheet</button>
+    <button id="clearBtn">Clear Worksheet</button>
+</div>
+    <!----------------------------------------------- JAVASCRIPT SECTION -------------------------------------------->
+    <script src="indexBudget.js"></script>
+    <!------------------------------------------------- JAVASCRIPT END ---------------------------------------------->
+</body>
+</html>
+    <!---------------------------------------------------- THE END  ------------------------------------------------->
+
+    
